@@ -8,7 +8,7 @@ import { projects } from "./content";
 const pages = [
   { href: "/", label: "Home" },
   { href: "/projects", label: "Projects" },
-  { href: "/info", label: "Info" },
+  { href: "/info", label: "Resume" },
   { href: "/contact", label: "Contact" },
 ];
 const details = projects.map(p => ({ href: "/projects/" + p.slug, label: p.name }));

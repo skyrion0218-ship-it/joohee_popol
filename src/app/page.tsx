@@ -16,7 +16,6 @@ export default function Home() {
               {email ? <a href={"mailto:" + email}>✉　{email}</a> : <Link href="/contact">Contact ↗</Link>}
             </div>
           </div>
-          <div className="cloud" aria-hidden="true" />
         </div>
       </div>
       <section className="wrap">
